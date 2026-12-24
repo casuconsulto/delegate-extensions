@@ -1,0 +1,13 @@
+<section data-pane="youtube-upload">
+  <h2>youtube upload</h2>
+  <p data-field="last">no uploads recorded yet</p>
+  <p data-field="quota"></p>
+</section>
+<script>
+fetch("state.json").then(r => r.json()).then(s => {
+  const el = document.querySelector('[data-pane="youtube-upload"]');
+  if (s.last) el.querySelector('[data-field="last"]').textContent =
+    `${s.last.title} — ${s.last.status} ${s.last.url || ""}`;
+  if (s.note) el.querySelector('[data-field="quota"]').textContent = s.note;
+}).catch(() => {});
+</script>

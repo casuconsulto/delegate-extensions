@@ -1,0 +1,1 @@
+{"approval":"required","capability":"youtube-upload","control_surface":{"data":"state.json","entry":"pane.html","pane_id":"youtube-upload","title":"youtube upload"},"idempotency":"ledger","name":"youtube-upload","payload_schema":"schema/upload.schema.json","result_schema":"schema/result.schema.json","verbs":["validate","upload"],"version":"0.1.0","worker":"worker.py"}

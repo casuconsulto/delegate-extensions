@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","additionalProperties":false,"properties":{"audio":{"type":"string"},"idempotency_key":{"minLength":1,"type":"string"},"out":{"type":"string"},"playbook":{"type":"string"},"seed":{"default":343,"type":"integer"}},"required":["playbook","audio","out","idempotency_key"],"title":"kinesys-render spec","type":"object"}

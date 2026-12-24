@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","properties":{"idempotency_key":{"type":"string"},"out":{"type":["string","null"]},"reason":{"type":"string"},"spec_hash":{"type":"string"},"status":{"enum":["validated","rendered","refused","failed","duplicate"]}},"required":["status","spec_hash","idempotency_key"],"title":"kinesys-render result","type":"object"}
